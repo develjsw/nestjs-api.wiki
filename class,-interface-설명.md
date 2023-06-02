@@ -1,4 +1,6 @@
 ~~~
+＊ 클래스명은 필자가 설정한 명칭이며 사용 용도에 맞게 작성 함
+
 [ ValidationPipe implements PipeTransform<any> ]
 - 입력 데이터 유효성 검사에 사용
 - DTO에서 사용하는 class-validator( @IsNotEmpty, @IsOptional @IsString ...)와 함께 사용 됨 
