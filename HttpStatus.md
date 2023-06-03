@@ -10,8 +10,8 @@ ex) https://developer.mozilla.org/ko/docs/Web/HTTP/Status/100
 |SWITCHING_PROTOCOLS|101|-|
 |PROCESSING|102|-|
 |EARLYHINTS|103|-|
-|OK|200|-|
-|CREATED|201|-|
+|OK|200|요청 성공 응답 코드|
+|CREATED|201|요청 성공 자원 생성 성공 응답 코드|
 |ACCEPTED|202|-|
 |NON_AUTHORITATIVE_INFORMATION|203|-|
 |NO_CONTENT|204|-|
