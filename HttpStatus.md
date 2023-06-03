@@ -10,11 +10,11 @@ ex) https://developer.mozilla.org/ko/docs/Web/HTTP/Status/100
 |SWITCHING_PROTOCOLS|101|-|
 |PROCESSING|102|-|
 |EARLYHINTS|103|-|
-|OK|200|요청 성공 응답 코드|
-|CREATED|201|요청 성공 자원 생성 성공 응답 코드|
-|ACCEPTED|202|-|
-|NON_AUTHORITATIVE_INFORMATION|203|-|
-|NO_CONTENT|204|-|
+|OK|200|요청 성공, 응답|
+|CREATED|201|요청 성공, 자원 생성 성공 응답|
+|ACCEPTED|202|요청 접수, 처리 작업 전 OR 시작|
+|NON_AUTHORITATIVE_INFORMATION|203|https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/203|
+|NO_CONTENT|204|요청 성공, 현재 페이지에서 벗어나지 않아도 된다는 응답 ex) 저장 후 편집 계속 기능 구현에 사용|
 |RESET_CONTENT|205|-|
 |PARTIAL_CONTENT|206|-|
 |AMBIGUOUS|300|-|
