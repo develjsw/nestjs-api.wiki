@@ -2,9 +2,6 @@
 * HTTP 상태 코드가 정리되어 있는 파일 - node_modules/@nestjs/common/enums/http-status.enum.d.ts
 * 상태 코드 값에 대한 설명 문서 - https://developer.mozilla.org/ko/docs/Web/HTTP/Status/상태 코드 값
 ex) https://developer.mozilla.org/ko/docs/Web/HTTP/Status/100
-
-* http-status.enum.d.ts 파일에 기재되어 있는 상태 코드 값
-
 ~~~
 
 |코드명|코드값|설명|
