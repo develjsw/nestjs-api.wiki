@@ -17,6 +17,8 @@ console.log(returnParams({name: "이름", age: 31, address: "주소"})); // {nam
 - 전개 연산자는 배열이나 객체의 요소들을 분해하여 개별 요소로 확장하거나 병합하는 데 사용 
 - 배열 또는 객체의 값들을 개별적인 요소로 쪼개서 사용할 때 유용
 ~~~
+EX)
+
 const arr1 = [1, 2, 3];
 const arr2 = [4, 5, 6];
 const obj1 = {name: "이름1", age: 31, address: "주소1"};
